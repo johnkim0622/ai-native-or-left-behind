@@ -2,7 +2,6 @@
 
 **🔗 Try it yourself:** [Where do you stand? Interactive tool](https://ai-native-or-left-behind.streamlit.app/): pick your age, degree and job type to see your predicted chance of using AI at work.
 
-🚧 **Status: draft results (Nov 2026). Final polish through early Dec 2026.**
 
 **Are young workers really "AI natives" at work? I analyzed a national survey of 1,103 employed
 U.S. adults to find out. Short answer: your job and your degree matter far more than your age.**
